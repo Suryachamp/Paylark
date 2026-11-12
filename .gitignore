@@ -1,0 +1,19 @@
+# Local, not part of the submission
+keep_awake.py
+*.pdf
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+backend/.env
+
+# Node
+node_modules/
+.next/
+frontend/.env.local
+*.tsbuildinfo
+next-env.d.ts
+
+.DS_Store
