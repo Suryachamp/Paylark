@@ -1,0 +1,81 @@
+.merchant {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.merchantText {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.merchantName {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-weight: var(--weight-medium);
+}
+
+.secondary {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+
+@media (min-width: 640px) {
+  .secondary { display: none; }
+}
+
+.inlineStatus { font-weight: var(--weight-medium); }
+.pending { color: var(--color-warning); }
+.failed { color: var(--color-danger); }
+.refunded { color: var(--color-neutral); }
+
+.muted { color: var(--color-text-muted); }
+
+.date {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.3;
+}
+
+.time {
+  font-size: var(--text-xs);
+  color: var(--color-text-subtle);
+}
+
+.amount { font-weight: var(--weight-semibold); }
+
+/* Money that didn't actually move. */
+.struck {
+  color: var(--color-text-subtle);
+  font-weight: var(--weight-regular);
+  text-decoration: line-through;
+  text-decoration-color: color-mix(in srgb, currentColor 50%, transparent);
+}
+
+.emptyTitle { font-weight: var(--weight-semibold); }
+
+.emptyText {
+  margin-bottom: var(--space-2);
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.staleWarning {
+  padding: var(--space-2) var(--space-5);
+  background: var(--color-warning-soft);
+  font-size: var(--text-sm);
+  color: var(--color-warning);
+}
+
+.staleWarning button {
+  border: 0;
+  background: none;
+  font-weight: var(--weight-semibold);
+  text-decoration: underline;
+  color: inherit;
+  cursor: pointer;
+}
