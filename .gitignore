@@ -17,3 +17,6 @@ frontend/.env.local
 next-env.d.ts
 
 .DS_Store
+
+# Editor settings
+.vscode/
