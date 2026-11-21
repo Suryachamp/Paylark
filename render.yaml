@@ -2,7 +2,7 @@
 # (Neon/Supabase) and passed in as DATABASE_URL.
 services:
   - type: web
-    name: settle-api
+    name: paylark-api
     runtime: docker
     rootDir: backend
     dockerfilePath: ./Dockerfile

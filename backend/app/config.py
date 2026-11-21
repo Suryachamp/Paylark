@@ -6,7 +6,7 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 
-    database_url: str = "postgresql://settle:settle@localhost:5432/settle"
+    database_url: str = "postgresql://paylark:paylark@localhost:5432/paylark"
     # Comma-separated so it is easy to set on a hosting dashboard.
     cors_origins: str = "http://localhost:3000"
     enable_fault_injection: bool = True

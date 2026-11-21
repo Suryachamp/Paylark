@@ -1,8 +1,8 @@
-# Settle
+# Paylark
 
 Pay card bills, earn reward coins, and see where your money goes.
 
-Settle is a slice of a consumer payments app. It covers a transactions dashboard over ~10k payments, spend analytics that cross-filter the table, and a rewards wallet with a redeem flow. The backend is a real API on PostgreSQL.
+Paylark is a slice of a consumer payments app. It covers a transactions dashboard over ~10k payments, spend analytics that cross-filter the table, and a rewards wallet with a redeem flow. The backend is a real API on PostgreSQL.
 
 | | |
 |---|---|
@@ -49,9 +49,9 @@ On Debian/Ubuntu, if `python3 -m venv` complains about `ensurepip`, run `sudo ap
 ### Tests
 
 ```bash
-docker compose exec db createdb -U settle settle_test   # once
+docker compose exec db createdb -U paylark paylark_test   # once
 cd backend && pip install -r requirements-dev.txt
-TEST_DATABASE_URL=postgresql://settle:settle@localhost:5432/settle_test pytest
+TEST_DATABASE_URL=postgresql://paylark:paylark@localhost:5432/paylark_test pytest
 ```
 
 ## API

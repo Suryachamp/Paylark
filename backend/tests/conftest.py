@@ -1,7 +1,7 @@
 """Tests run against a real Postgres (the behaviour under test is transactional).
 
 Point TEST_DATABASE_URL at a throwaway database; it is wiped on every run.
-    TEST_DATABASE_URL=postgresql://settle:settle@localhost:5432/settle_test pytest
+    TEST_DATABASE_URL=postgresql://paylark:paylark@localhost:5432/paylark_test pytest
 """
 
 import os
@@ -11,7 +11,7 @@ import psycopg
 import pytest
 from fastapi.testclient import TestClient
 
-TEST_DB = os.environ.get("TEST_DATABASE_URL", "postgresql://settle:settle@localhost:5432/settle_test")
+TEST_DB = os.environ.get("TEST_DATABASE_URL", "postgresql://paylark:paylark@localhost:5432/paylark_test")
 os.environ["DATABASE_URL"] = TEST_DB  # must be set before the app reads settings
 
 from scripts.seed import Report, clean, load  # noqa: E402

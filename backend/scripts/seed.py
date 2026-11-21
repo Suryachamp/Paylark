@@ -164,7 +164,7 @@ def clean(rows: list[dict[str, Any]], report: Report) -> list[dict[str, Any]]:
 def load(conn: psycopg.Connection[Any], rows: list[dict[str, Any]]) -> None:
     conn.execute(SCHEMA.read_text())
     user_id = conn.execute(
-        "INSERT INTO users (name, email) VALUES ('Demo User', 'demo@settle.app') RETURNING id"
+        "INSERT INTO users (name, email) VALUES ('Demo User', 'demo@paylark.app') RETURNING id"
     ).fetchone()[0]
 
     cat_ids = {

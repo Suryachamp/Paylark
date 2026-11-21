@@ -1,4 +1,4 @@
--- Settle schema (PostgreSQL 16+; developed against 18).
+-- Paylark schema (PostgreSQL 16+; developed against 18).
 -- Applied by `python -m scripts.seed`, which drops and recreates everything.
 
 CREATE EXTENSION IF NOT EXISTS pg_trgm;

@@ -9,7 +9,7 @@ const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: { default: "Settle", template: "%s · Settle" },
+  title: { default: "Paylark", template: "%s · Paylark" },
   description: "Pay card bills, earn coins, and see where your money goes.",
 };
 

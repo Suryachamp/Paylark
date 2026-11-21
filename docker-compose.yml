@@ -1,17 +1,17 @@
 services:
   db:
     image: postgres:18
-    container_name: settle-db
+    container_name: paylark-db
     environment:
-      POSTGRES_USER: settle
-      POSTGRES_PASSWORD: settle
-      POSTGRES_DB: settle
+      POSTGRES_USER: paylark
+      POSTGRES_PASSWORD: paylark
+      POSTGRES_DB: paylark
     ports:
       - "5432:5432"
     volumes:
       - pgdata:/var/lib/postgresql
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U settle -d settle"]
+      test: ["CMD-SHELL", "pg_isready -U paylark -d paylark"]
       interval: 2s
       timeout: 3s
       retries: 20
